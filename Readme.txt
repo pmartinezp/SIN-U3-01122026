@@ -1,0 +1,1 @@
+Información antes del repositorio
